@@ -1,78 +1,148 @@
-# Baneta — Official Download Website
+<div align="center">🟢 Baneta Browser
 
-Premium, bilingual (English / فارسی with full RTL support) static website for **Baneta**, a modern offline-first browser.
-Pure HTML5, CSS3 and vanilla JavaScript. No frameworks, no build step, no backend, no external requests.
+Beyond the Connection.
 
-```
-baneta-website/
-├── index.html            Main page
-├── 404.html              Custom 404 page
-├── css/style.css         Design system (CSS variables) + all styles
-├── js/main.js            CONFIG, translations (EN/FA) and all behavior
-├── assets/
-│   ├── logo/             baneta-mark.svg
-│   ├── icons/            favicon.svg, apple-touch-icon.png, icon-512.png
-│   └── images/           og-image.svg / og-image.png (1200×630), put screenshots here
-└── README.md
-```
+A modern, offline-first browser built for a world where connectivity isn't always guaranteed.
 
-## 1. Configure (everything is in one place)
+<br><!-- Replace with your actual logo --><img src="assets/logo/baneta-logo.png" alt="Baneta Logo" width="120"><br><br>
 
-Open `js/main.js` and edit the `CONFIG` object at the top:
+"Platform" (https://img.shields.io/badge/Platform-Android-00C48C?style=for-the-badge&logo=android&logoColor=white)
+"Language" (https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+"License" (https://img.shields.io/badge/License-TBD-gray?style=for-the-badge)
+"Status" (https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
 
-| Key | Purpose |
-|---|---|
-| `downloadUrl` | APK link (relative path such as `downloads/Baneta-1.0.0.apk`, or a full `https://` URL). While it is `YOUR_DOWNLOAD_URL` or empty, the site shows a "Coming soon" state instead of a broken button. |
-| `version`, `fileSize`, `minAndroidVersion`, `releaseDate` | Shown in the version information card. Placeholders display "Coming soon". `releaseDate` uses ISO format, e.g. `2026-12-15`. |
-| `contactEmail` | Updates every mail link on the page. |
-| `defaultLanguage` | `"auto"` (browser language, saved choice), `"en"` or `"fa"`. |
-| `trackDownloadProgress` | `true` shows real byte progress when the server allows it. Otherwise the browser's native download is used. No fake progress is ever shown. |
-| `screenshots` | Paths to real screenshots (`home`, `library`, `chat`, `saver`). Empty entries stay clearly labeled placeholders. |
-| `releases` | Release notes for the modal, with `notes.en` and `notes.fa` arrays. |
-| `extraPlatforms` | Add more platforms later; platform tabs appear automatically when more than one exists. |
+<br>"Download Baneta" (#-download) • "Features" (#-features) • "Contact" (#-contact)
 
-Release notes example:
+</div>---
 
-```js
-releases: [
-  { version: "1.0.0", date: "2026-12-15", tag: "Initial release",
-    notes: { en: ["First public release."], fa: ["اولین انتشار عمومی."] } }
-]
-```
+🌐 About Baneta
 
-Hosting the APK: put the file in a `downloads/` folder next to `index.html`, or link to GitHub Releases / any file host.
-For live progress with a cross-origin host, the server must send `Access-Control-Allow-Origin` and a `Content-Length` header; otherwise the browser downloads the file natively.
+Baneta is an Android browser developed with Kotlin, designed to make browsing more accessible, efficient, and useful even when internet connectivity is limited or unavailable.
 
-## 2. Edit text (English and Persian)
+Unlike traditional browsers that primarily focus on online experiences, Baneta explores a different approach by combining browsing with offline accessibility and local communication.
 
-All page text lives in the `I18N` object in `js/main.js` (`en` and `fa`). FAQ answers are `faq.a1` … `faq.a6`.
-Review `faq.a6` ("Is Baneta free?"): it currently says pricing will be published with the release. Replace it with your final answer.
+Our goal is simple:
 
-## 3. Run locally
+Make the digital world more accessible, even without a constant internet connection.
 
-Open `index.html` in a browser, or serve the folder:
+---
 
-```bash
-python3 -m http.server 8080
-# http://localhost:8080
-```
+✨ Features
 
-## 4. Deploy
+💬 Offline Local Chat
 
-Upload the folder to any static host (GitHub Pages, Netlify, Cloudflare Pages, Vercel, or plain Nginx/Apache).
+Communicate locally without requiring an active internet connection.
 
-- **404 page:** Netlify, Cloudflare Pages and GitHub Pages use `404.html` automatically. On Nginx add `error_page 404 /404.html;`. Deploy at the domain root so the relative asset paths resolve.
-- **Open Graph:** `og:image` uses a relative path. After you know the final domain, change it (and the Twitter image) to an absolute URL, e.g. `https://example.com/assets/images/og-image.png`.
-- **Favicon / icons:** replace the files in `assets/icons` and `assets/logo` to change the branding.
+📚 Offline Library
 
-## 5. Accessibility and performance
+Save and organize useful content for future access, even when you're offline.
 
-Semantic landmarks, skip link, keyboard-accessible menu/FAQ/modal (focus trap, Esc to close), visible focus rings, ARIA states, and `prefers-reduced-motion` support. The background canvas pauses when the tab is hidden and uses fewer nodes on low-end devices. Scroll animations use `IntersectionObserver`.
+📄 Save Web Pages
 
-## 6. Notes
+Save web pages and revisit them later without needing an internet connection.
 
-- The phone in the hero is an **illustrative concept**, labeled as such. It is not a real screenshot.
-- The site makes no privacy, encryption or security claims.
-- Fonts use the system stack (`Inter` if installed, then system fonts; `Vazirmatn` / Tahoma for Persian). To bundle a font, add a local `@font-face` in `css/style.css`.
+🌱 Data Saver Mode
 
-Developed by Seyed Mohammad Hossein Ahmadi — baneta.ahmadi@gmail.com
+Reduce internet data consumption by preventing images from loading while browsing.
+
+🌐 Modern Browsing Experience
+
+Enjoy a clean, modern, and user-friendly browsing interface.
+
+---
+
+🎯 Our Vision
+
+Baneta is built around three main principles:
+
+- Accessibility: Useful digital experiences should not depend entirely on internet availability.
+- Efficiency: Reduce unnecessary data consumption and make browsing more efficient.
+- Independence: Give users more ways to access and manage their content locally.
+
+---
+
+📱 Screenshots
+
+Screenshots of Baneta will be added here.
+
+Browser| Offline Library| Local Chat
+Coming Soon| Coming Soon| Coming Soon
+
+---
+
+🛠️ Technology Stack
+
+Technology| Purpose
+Kotlin| Main programming language
+Android SDK| Android application development
+
+---
+
+📥 Download
+
+The official Baneta release will be published here.
+
+Check the GitHub Releases section for available versions:
+
+""GitHub Releases" (https://img.shields.io/badge/GitHub-Releases-00C48C?style=for-the-badge&logo=github)" (../../releases)
+
+Installation instructions will be provided with each release.
+
+---
+
+🗺️ Roadmap
+
+Our development roadmap may include:
+
+- [x] Kotlin-based Android development
+- [x] Offline library concept
+- [x] Web page saving
+- [x] Data Saver mode
+- [x] Local offline chat concept
+- [ ] Public stable release
+- [ ] Improved offline content management
+- [ ] Enhanced user experience
+- [ ] Additional customization options
+- [ ] Future platform expansion
+
+Roadmap items are subject to change.
+
+---
+
+👨‍💻 Developer
+
+Seyed Mohammad Hossein Ahmadi
+
+Independent Developer & Creator of Baneta.
+
+Baneta is an independent project developed with the goal of exploring a more accessible and offline-friendly browsing experience.
+
+📧 Email: baneta.ahmadi@gmail.com
+
+---
+
+🤝 Contributions
+
+Suggestions, feedback, and ideas are welcome.
+
+If you discover a problem or have an idea that could improve Baneta, feel free to open an issue.
+
+---
+
+📜 License
+
+The licensing terms for Baneta have not yet been specified.
+
+Please check this repository for future licensing information.
+
+---
+
+<div align="center">🟢 Baneta
+
+Beyond the Connection.
+
+Made with passion by Seyed Mohammad Hossein Ahmadi.
+
+© 2026 Baneta. All rights reserved.
+
+</div>
