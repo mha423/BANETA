@@ -9,7 +9,7 @@ const CONFIG = {
   appName: "Baneta",
   version: "1.0.0",
   platform: "Android",
-  downloadUrl: "YOUR_DOWNLOAD_URL",          // e.g. "downloads/Baneta-1.0.0.apk" or a full https:// link
+  downloadUrl: "https://mha423.github.io/BANETA/apps/com.example.baneta.browser_1_12495.apk",          // e.g. "downloads/Baneta-1.0.0.apk" or a full https:// link
   fileSize: "Coming soon",                   // e.g. "24 MB"
   minAndroidVersion: "YOUR_MIN_ANDROID_VERSION", // e.g. "Android 8.0"
   releaseDate: "",                           // ISO date, e.g. "2026-12-15"
